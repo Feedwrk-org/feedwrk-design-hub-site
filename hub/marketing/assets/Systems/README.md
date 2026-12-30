@@ -1,0 +1,5 @@
+System marks for overview artifacts, figures and slides that show where product data comes from or goes: CRMs (HubSpot, Pipedrive, Salesforce, Zoho), ERPs (SAP, Odoo, Oracle), PIM (Pimcore), store platforms not in Channels (Magento, WordPress), office and design tools (Google Sheets, Google Drive, Gmail, Figma, Adobe InDesign, Notion, Mailchimp), automation (Zapier, Make, n8n), ads (Google Ads) and AI (Claude, OpenAI).
+
+Sources: Simple Icons 16.41 (CC0) and SVG Logos by Gil Barbara (CC0, for Pipedrive, Salesforce, Magento, Oracle, Adobe InDesign, OpenAI), in brand colour. Odoo, Pimcore, Zoho, SAP and n8n are cropped to their own shape. Notion is black: on a dark ground, put it on a light chip.
+
+Use them only as examples of where data can come from or go, with the name beside or under the mark. Never as certified integrations, never as a partners wall or decoration. Each brand's own guidelines apply. Microsoft Excel, Amazon, Klaviyo, Canva, Visma and Latvian systems (Horizon, Jumis, PayTraq, eTrader) have no free mark: show the name, or the Files icon for the format.

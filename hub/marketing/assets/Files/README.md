@@ -1,0 +1,1 @@
+File and format icons drawn in the landing icon style: single stroke in ink #18181b, 24 view box, shown at 48px. XML, CSV, XLSX, XLS, ODS, DOCX, ODT, PPTX, PDF, TXT, HTML, JSON and ZIP carry a filled ink label (IBM Plex Mono 600); image, API and feed URL are plain strokes. Inverted on dark grounds. Always next to a word, never alone.
